@@ -24,4 +24,4 @@ SortArray_Copy(copy, array);
 Doesn't return anything.
 
 # Remarks
-Both sorted arrays needs to have the same size.
+* Both sorted arrays needs to have the same size.
