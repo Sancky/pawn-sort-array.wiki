@@ -22,4 +22,4 @@ printf("Occurences count for element 7: %d", SortArray_CountOccurences(array, 7)
 ``` 
 
 # Returns
-Returns true if value exists, otherwise false.
+Returns the count.
